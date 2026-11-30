@@ -21,4 +21,6 @@ data/raw/*
 data/processed/*
 
 # Jupyter
-.DS_Store
+.DS_Storestreaming_pipeline/ca.pem
+__pycache__/
+.ipynb_checkpoints/
