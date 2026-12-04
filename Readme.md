@@ -233,5 +233,34 @@ This project demonstrates practical understanding of:
 - Applying data quality and reliability practices.
 - Managing project code using Git and GitHub.
 
+
+## Automated Testing
+
+The project includes automated data quality tests using Pytest.
+
+### Validation checks
+- Verifies that all required CSV files exist.
+- Checks that datasets are not empty.
+- Validates missing values.
+- Detects duplicate rows.
+
+### Run Tests
+
+Install Pytest:
+
+```bash
+pip install pytest
+```
+
+Execute tests:
+
+```bash
+pytest -v
+```
+
+Expected result: 1 test passed.
+
+
 **Repository:** [End-to-End Data Engineering Project](https://github.com/AbhayManhas26/end-to-end-data-engineering)
+
 
